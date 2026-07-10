@@ -1,0 +1,4 @@
+interface:
+  display_name: "足球投注市场结构分析"
+  short_description: "自主搜索比赛资料并用模型寻找足球盘口中最有依据的反市场机会"
+  default_prompt: "使用 $analyze-football-betting-markets，从这场对局名称开始自主搜索资料、建立数学模型、分析盘口主线，并给出最佳EV与最反市场的投注方案。"
